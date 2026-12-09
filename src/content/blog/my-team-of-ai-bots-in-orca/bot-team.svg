@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" aria-labelledby="t d">
+  <title id="t">How my bot team is organised</title>
+  <desc id="d">I decide and give the OK. Four bots, each a folder with SOUL.md and MEMORY.md and read-only by default: Media Max for the media stack, Hacker Heike for security tests, Doku Doris for the documentation and Blob Babo for the blog. The bots hand bigger code work to short-lived workers in their own git worktree, track work as items with the status in progress, waiting or needs you, and run recurring jobs as automations. Items that need me come back as quick-reply questions.</desc>
+  <style>
+    .bg { fill: #ffffff; stroke: #e5e5e5; }
+    .box { fill: #fafaf9; stroke: #d9d9d6; }
+    .me { fill: #fbeceb; stroke: #a62c21; }
+    .chip { fill: #e8eef7; stroke: #1f4e8c; }
+    .h { font: 700 15px Inter, 'Segoe UI', system-ui, sans-serif; fill: #1d1e21; }
+    .b { font: 600 13px Inter, 'Segoe UI', system-ui, sans-serif; fill: #1d1e21; }
+    .s { font: 400 12px Inter, 'Segoe UI', system-ui, sans-serif; fill: #5b5e66; }
+    .m { font: 600 11px 'JetBrains Mono', Consolas, monospace; fill: #1f4e8c; }
+    .r { font: 700 13px Inter, 'Segoe UI', system-ui, sans-serif; fill: #a62c21; }
+    .lbl { font: 600 12px Inter, 'Segoe UI', system-ui, sans-serif; fill: #3d3f45; }
+    .arrow { stroke: #3d3f45; stroke-width: 2; fill: none; }
+    .dash { stroke: #3d3f45; stroke-width: 2; fill: none; stroke-dasharray: 5 4; }
+    .head { fill: #3d3f45; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #1c1d21; stroke: #2f3137; }
+      .box { fill: #23252a; stroke: #3a3c43; }
+      .me { fill: #33201f; stroke: #e0786d; }
+      .chip { fill: #22324a; stroke: #8db4ec; }
+      .h, .b { fill: #e7e7e4; }
+      .s { fill: #a3a6ad; }
+      .m { fill: #8db4ec; }
+      .r { fill: #e0786d; }
+      .lbl { fill: #c9cacd; }
+      .arrow, .dash { stroke: #c9cacd; }
+      .head { fill: #c9cacd; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0.5" y="0.5" width="759" height="389" rx="12"/>
+  <text class="h" x="24" y="36">How my bot team is organised</text>
+
+  <!-- Me -->
+  <rect class="me" x="24" y="146" width="124" height="76" rx="10"/>
+  <text class="r" x="86" y="176" text-anchor="middle">Me</text>
+  <text class="s" x="86" y="196" text-anchor="middle">decide,</text>
+  <text class="s" x="86" y="211" text-anchor="middle">say OK</text>
+
+  <path class="arrow" d="M148 184 C172 184 172 87 196 87" marker-end="url(#a)"/>
+  <path class="arrow" d="M148 184 C172 184 172 147 196 147" marker-end="url(#a)"/>
+  <path class="arrow" d="M148 184 C172 184 172 207 196 207" marker-end="url(#a)"/>
+  <path class="arrow" d="M148 184 C172 184 172 267 196 267" marker-end="url(#a)"/>
+
+  <!-- Bots -->
+  <rect class="box" x="198" y="62" width="262" height="50" rx="10"/>
+  <text class="b" x="214" y="83">Media Max</text>
+  <text class="s" x="214" y="101">home media stack, morning check</text>
+  <rect class="box" x="198" y="122" width="262" height="50" rx="10"/>
+  <text class="b" x="214" y="143">Hacker Heike</text>
+  <text class="s" x="214" y="161">in-house attacker, written scope</text>
+  <rect class="box" x="198" y="182" width="262" height="50" rx="10"/>
+  <text class="b" x="214" y="203">Doku Doris</text>
+  <text class="s" x="214" y="221">weekly docs check, read-only</text>
+  <rect class="box" x="198" y="242" width="262" height="50" rx="10"/>
+  <text class="b" x="214" y="263">Blob Babo</text>
+  <text class="s" x="214" y="281">blog: stories, drafts, this post</text>
+  <text class="m" x="329" y="312" text-anchor="middle">SOUL.md · MEMORY.md · read-only by default</text>
+
+  <!-- Bracket from bots to what they use -->
+  <path class="arrow" d="M460 177 L480 177"/>
+  <path class="arrow" d="M480 97 L480 267"/>
+  <path class="arrow" d="M480 97 L510 97" marker-end="url(#a)"/>
+  <path class="arrow" d="M480 182 L510 182" marker-end="url(#a)"/>
+  <path class="arrow" d="M480 267 L510 267" marker-end="url(#a)"/>
+
+  <!-- Workers, items, automations -->
+  <rect class="chip" x="512" y="62" width="224" height="70" rx="10"/>
+  <text class="b" x="528" y="85">Workers</text>
+  <text class="s" x="528" y="104">short-lived, own git worktree,</text>
+  <text class="s" x="528" y="120">one task, then report back</text>
+  <rect class="chip" x="512" y="147" width="224" height="70" rx="10"/>
+  <text class="b" x="528" y="170">Items</text>
+  <text class="s" x="528" y="189">in progress · waiting ·</text>
+  <text class="s" x="528" y="205">needs you</text>
+  <rect class="chip" x="512" y="232" width="224" height="70" rx="10"/>
+  <text class="b" x="528" y="255">Automations</text>
+  <text class="s" x="528" y="274">on a schedule or</text>
+  <text class="s" x="528" y="290">when something happens</text>
+
+  <!-- Back to me -->
+  <path class="dash" d="M736 182 L748 182 L748 350 L86 350 L86 226" marker-end="url(#a)"/>
+  <text class="lbl" x="417" y="370" text-anchor="middle">"needs you" comes back to me as a quick-reply question</text>
+</svg>
