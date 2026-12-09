@@ -1,5 +1,5 @@
 ---
-title: "Vier Bots, je ein Job: mein kleines KI-Team in Orca"
+title: "Max, Heike, Doris und Babo: ein Experiment mit langlebigen KI-Agenten"
 description: "Ich habe ein paar langlebigen KI-Agenten je eine Aufgabe gegeben: ein Medien-Hausmeister, eine Angreiferin im eigenen Haus, eine Doku-Prüferin und ein Blog-Bot. Wie ich das in Orca aufgebaut habe, was funktioniert und wo mir meine eigenen Leitplanken im Weg stehen."
 pubDate: 2026-12-09
 tags: ["AI", "Automation"]
@@ -8,7 +8,7 @@ draft: true
 translation: ai
 ---
 
-Diesen Beitrag hat ein Bot vorbereitet. Er heißt Blob Babo, ist einer von vier KI-Bots, die ich mir in den letzten
+Diesen Beitrag hat ein Bot vorbereitet. Er heißt Blog Babo, ist einer von vier KI-Bots, die ich mir in den letzten
 Wochen eingerichtet habe, und sein Job ist dieser Blog. Wenn er sich weiter unten selbst beschreibt, behalt das also im
 Hinterkopf.
 
@@ -30,7 +30,8 @@ ein paar langlebige, jeder mit genau einer Aufgabe. Ich nenne sie Bots.
 
 ## Was ein Bot ist (bei mir)
 
-Ein Bot ist erstaunlich wenig. Er ist ein Ordner, sein Zuhause, mit ein paar Markdown-Dateien:
+Die Bots sind mein eigenes Setup auf Orca. Ein Bot ist erstaunlich wenig.
+Er ist ein Ordner, sein Zuhause, mit ein paar Markdown-Dateien:
 
 - **`SOUL.md`** – wofür der Bot da ist, wie er arbeitet und was er nie tun darf.
 - **`MEMORY.md`** – was er bisher gelernt hat und beim nächsten Mal noch wissen soll.
@@ -55,18 +56,21 @@ I look after the home media stack: Jellyfin and the download tools.
 - Put internal details into anything public.
 ```
 
-Ein paar Regeln gelten für alle:
+Die Bots, ihre Ordner und diese Regeln sind mein eigenes Setup:
 
 - **Erst mal nur lesen.** Ein neuer Bot darf schauen, aber nichts anfassen. Jede Änderung braucht mein OK.
-- **Worker machen die schwere Arbeit.** Größere Code-Aufgaben gehen an kurzlebige Worker. Jeder startet in seinem
-  eigenen Git-Worktree, erledigt eine Aufgabe und meldet sich zurück. Der Bot behält den Überblick, der Worker schreibt
-  den Code.
+- **Keine große Code-Arbeit im Bot selbst.** Der Bot behält den Überblick und gibt das Programmieren an einen Worker ab.
+
+Den Rest musste ich nicht bauen. Das bringt Orca mit, und die Bots nutzen es einfach:
+
+- **Worker.** Kurzlebige Agenten für jeweils eine Aufgabe. Ein Worker startet in seinem eigenen Git-Worktree, erledigt
+  den Job und meldet sich zurück.
 - **Items statt Zurückscrollen.** Arbeit wird als Items mit einem einfachen Status verfolgt: *in Arbeit*, *wartet*
   oder *braucht dich*. Wenn etwas mich braucht, kommt es als Frage mit Schnellantworten, die Entscheidung geht also
   schnell.
-- **Automationen für die Routine.** Wiederkehrende Jobs laufen nach Zeitplan oder wenn etwas passiert.
+- **Automationen.** Wiederkehrende Jobs laufen nach Zeitplan oder wenn etwas passiert.
 
-![Diagramm: Ich entscheide und gebe das OK. Von mir gehen Pfeile zu vier Bots, jeder ein Ordner mit SOUL.md und MEMORY.md: Media Max für den Medien-Stack, Hacker Heike für Sicherheitstests, Doku Doris für die Dokumentation und Blob Babo für den Blog. Die Bots geben größere Code-Arbeit an kurzlebige Worker in eigenen Git-Worktrees, verfolgen ihre Arbeit als Items mit dem Status in Arbeit, wartet oder braucht dich und lassen wiederkehrende Jobs als Automationen laufen. Items, die mich brauchen, kommen als Fragen mit Schnellantworten zu mir zurück.](./bot-team.svg)
+![Diagramm: Ich entscheide und gebe das OK. Von mir gehen Pfeile zu vier Bots, jeder ein Ordner mit SOUL.md und MEMORY.md (mein eigenes Setup): Media Max für den Medien-Stack, Hacker Heike für Sicherheitstests, Doku Doris für die Dokumentation und Blog Babo für den Blog. Die Bots nutzen, was in Orca eingebaut ist: Sie geben größere Code-Arbeit an kurzlebige Worker in eigenen Git-Worktrees, verfolgen ihre Arbeit als Items mit dem Status in Arbeit, wartet oder braucht dich und lassen wiederkehrende Jobs als Automationen laufen. Items, die mich brauchen, kommen als Fragen mit Schnellantworten zu mir zurück.](./bot-team.svg)
 
 ## Das Team
 
@@ -99,8 +103,11 @@ eine höfliche Checkliste aufhören würde. Jeder Fund muss mit einem echten Tes
 Problem sein“.
 
 Sie arbeitet nur innerhalb einer schriftlichen Scope-Datei: Was sie testen darf, steht dort drin, alles andere ist tabu.
-Außerdem läuft sie auf einem anderen Coding-Agenten (Pi) als der Rest des Teams. Was sie gefunden hat, schreibe ich hier
-nicht: Ihre Funde sind zum Beheben da, nicht zum Veröffentlichen.
+Außerdem läuft sie auf einem anderen Coding-Agenten (Pi) als der Rest des Teams, mit einem unzensierten Modell von
+[Venice.ai](https://venice.ai). Das probiere ich gerade noch aus: Gängige Modelle lehnen Angriffs-Tests gern ab, auch
+gegen die eigenen Systeme. Für die Angreiferin wollte ich deshalb sehen, wie sich ein unzensiertes Modell schlägt.
+
+Was sie gefunden hat, schreibe ich hier nicht: Ihre Funde sind zum Beheben da, nicht zum Veröffentlichen.
 
 ### Doku Doris – die Doku-Prüferin
 
@@ -113,11 +120,11 @@ tun sollen, ist das ein eigener Fund, und sie meldet ihn. Sobald Agenten deine D
 kein theoretisches Problem mehr. Ihre Grenzen stehen nicht nur in ihrer `SOUL.md`, sondern sind auch in ihren
 Agenten-Einstellungen gesetzt. Sie hängen also nicht allein davon ab, dass sie sich an den Prompt hält.
 
-### Blob Babo – der Blog-Bot
+### Blog Babo – der Blog-Bot
 
-Blob Babo sucht in meinen aktuellen Projekten nach Geschichten, schlägt Beiträge vor und wie man sie erzählt, und sorgt
-dafür, dass die Inhalte auch für andere KI-Agenten gut lesbar sind, nicht nur für Menschen. Dieser Beitrag ist Blob Babos
-Werk: Das Thema kam von mir, und Blob Babo hat den Entwurf auf Englisch und Deutsch geschrieben, das Diagramm gezeichnet
+Blog Babo sucht in meinen aktuellen Projekten nach Geschichten, schlägt Beiträge vor und wie man sie erzählt, und sorgt
+dafür, dass die Inhalte auch für andere KI-Agenten gut lesbar sind, nicht nur für Menschen. Dieser Beitrag ist Blog Babos
+Werk: Das Thema kam von mir, und Blog Babo hat den Entwurf auf Englisch und Deutsch geschrieben, das Diagramm gezeichnet
 und auf mein OK gewartet, bevor irgendetwas live ging.
 
 ## Was (noch) nicht so gut klappt

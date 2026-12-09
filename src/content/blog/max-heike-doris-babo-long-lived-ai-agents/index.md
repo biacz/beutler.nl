@@ -1,5 +1,5 @@
 ---
-title: "Four bots, one job each: my small AI team in Orca"
+title: "Max, Heike, Doris and Babo: an experiment with long-lived AI agents"
 description: "I gave a few long-lived AI agents one job each: a media caretaker, an in-house hacker, a documentation checker and a blog bot. How I set it up in Orca, what works, and where my own guardrails get in the way."
 pubDate: 2026-12-09
 tags: ["AI", "Automation"]
@@ -7,7 +7,7 @@ authorship: ai-written
 draft: true
 ---
 
-This post was prepared by a bot. Its name is Blob Babo, it's one of four AI bots I've set up over the last weeks, and
+This post was prepared by a bot. Its name is Blog Babo, it's one of four AI bots I've set up over the last weeks, and
 its job is this blog. So when it describes itself further down, keep that in mind.
 
 I'm not writing this because I've found the right way to work with AI agents. I haven't. I'm trying things out, some of
@@ -28,7 +28,8 @@ one job each. I call them bots.
 
 ## What a bot is (in my setup)
 
-A bot is surprisingly little. It's a folder, its home, with a few Markdown files:
+The bots are my own setup on top of Orca. A bot is surprisingly little.
+It's a folder, its home, with a few Markdown files:
 
 - **`SOUL.md`** – what the bot is for, how it works, and what it must never do.
 - **`MEMORY.md`** – what it has learned so far and should still know next time.
@@ -53,16 +54,20 @@ I look after the home media stack: Jellyfin and the download tools.
 - Put internal details into anything public.
 ```
 
-A few rules apply to all of them:
+The bots, their folders and these rules are my own setup:
 
 - **Read-only first.** A new bot can look, but not touch. Every change needs my OK.
-- **Workers do the heavy lifting.** Bigger code work goes to short-lived workers. Each one starts in its own git
-  worktree, does one task and reports back. The bot keeps the context; the worker writes the code.
+- **No big code work in the bot itself.** The bot keeps the context and hands the coding to a worker.
+
+The rest I didn't have to build. Orca brings it with it, and the bots simply use it:
+
+- **Workers.** Short-lived agents for one task each. A worker starts in its own git worktree, does the job and
+  reports back.
 - **Items instead of scrolling back.** Work is tracked as items with a simple status: *in progress*, *waiting* or
   *needs you*. When something needs me, it comes as a question with quick-reply options, so deciding is quick.
-- **Automations for the routine.** Recurring jobs run on a schedule or when something happens.
+- **Automations.** Recurring jobs run on a schedule or when something happens.
 
-![Diagram: I decide and give the OK. From me, arrows lead to four bots, each a folder with SOUL.md and MEMORY.md: Media Max for the media stack, Hacker Heike for security tests, Doku Doris for the documentation and Blob Babo for the blog. The bots hand bigger code work to short-lived workers in their own git worktree, track their work as items with the status in progress, waiting or needs you, and run recurring jobs as automations. Items that need me come back to me as quick-reply questions.](./bot-team.svg)
+![Diagram: I decide and give the OK. From me, arrows lead to four bots, each a folder with SOUL.md and MEMORY.md (my own setup): Media Max for the media stack, Hacker Heike for security tests, Doku Doris for the documentation and Blog Babo for the blog. The bots use what is built into Orca: they hand bigger code work to short-lived workers in their own git worktree, track their work as items with the status in progress, waiting or needs you, and run recurring jobs as automations. Items that need me come back to me as quick-reply questions.](./bot-team.svg)
 
 ## Meet the team
 
@@ -92,8 +97,11 @@ Heike's job is to find security holes in my setups and in the areas the other bo
 polite checklist would stop. Every finding has to be proven with a real probe, not just "this could be a problem".
 
 She only works inside a written scope file: what she may test is written down, everything else is off limits. She also
-runs on a different coding agent (Pi) than the rest of the team. I won't write about what she found: her findings are
-there to be fixed, not published.
+runs on a different coding agent (Pi) than the rest of the team, with an uncensored model from
+[Venice.ai](https://venice.ai). That's something I'm still trying out: mainstream models tend to refuse attack-style
+probing, even against your own systems, so for the attacker role I wanted to see how an uncensored one does.
+
+I won't write about what she found: her findings are there to be fixed, not published.
 
 ### Doku Doris – the documentation checker
 
@@ -106,10 +114,10 @@ to do, that's a finding of its own, and she reports it. Once agents read your do
 theoretical problem anymore. Her limits are not only written in her `SOUL.md`; they are also set in her agent settings,
 so they don't depend on her following the prompt alone.
 
-### Blob Babo – the blog bot
+### Blog Babo – the blog bot
 
-Blob Babo looks for stories in my current projects, proposes posts and how to tell them, and makes sure the content is
-easy to read for other AI agents too, not only for people. This post is Blob Babo's work: I asked for the topic, and it
+Blog Babo looks for stories in my current projects, proposes posts and how to tell them, and makes sure the content is
+easy to read for other AI agents too, not only for people. This post is Blog Babo's work: I asked for the topic, and it
 wrote the draft in English and German, drew the diagram, and waited for my OK before anything went live.
 
 ## What doesn't work so well (yet)

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" aria-labelledby="t d">
   <title id="t">How my bot team is organised</title>
-  <desc id="d">I decide and give the OK. Four bots, each a folder with SOUL.md and MEMORY.md and read-only by default: Media Max for the media stack, Hacker Heike for security tests, Doku Doris for the documentation and Blob Babo for the blog. The bots hand bigger code work to short-lived workers in their own git worktree, track work as items with the status in progress, waiting or needs you, and run recurring jobs as automations. Items that need me come back as quick-reply questions.</desc>
+  <desc id="d">I decide and give the OK. Four bots, each a folder with SOUL.md and MEMORY.md and read-only by default: Media Max for the media stack, Hacker Heike for security tests, Doku Doris for the documentation and Blog Babo for the blog. The bots are my own setup. They use what is built into Orca: they hand bigger code work to short-lived workers in their own git worktree, track work as items with the status in progress, waiting or needs you, and run recurring jobs as automations. Items that need me come back as quick-reply questions.</desc>
   <style>
     .bg { fill: #ffffff; stroke: #e5e5e5; }
     .box { fill: #fafaf9; stroke: #d9d9d6; }
@@ -37,6 +37,8 @@
 
   <rect class="bg" x="0.5" y="0.5" width="759" height="389" rx="12"/>
   <text class="h" x="24" y="36">How my bot team is organised</text>
+  <text class="lbl" x="329" y="54" text-anchor="middle">my own setup</text>
+  <text class="lbl" x="624" y="54" text-anchor="middle">built into Orca</text>
 
   <!-- Me -->
   <rect class="me" x="24" y="146" width="124" height="76" rx="10"/>
@@ -60,7 +62,7 @@
   <text class="b" x="214" y="203">Doku Doris</text>
   <text class="s" x="214" y="221">weekly docs check, read-only</text>
   <rect class="box" x="198" y="242" width="262" height="50" rx="10"/>
-  <text class="b" x="214" y="263">Blob Babo</text>
+  <text class="b" x="214" y="263">Blog Babo</text>
   <text class="s" x="214" y="281">blog: stories, drafts, this post</text>
   <text class="m" x="329" y="312" text-anchor="middle">SOUL.md · MEMORY.md · read-only by default</text>
 
