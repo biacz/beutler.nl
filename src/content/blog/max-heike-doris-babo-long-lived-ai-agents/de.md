@@ -4,7 +4,7 @@ description: "Ich habe ein paar langlebigen KI-Agenten je eine Aufgabe gegeben: 
 pubDate: 2026-12-09
 tags: ["AI", "Automation"]
 authorship: ai-written
-draft: true
+draft: false
 translation: ai
 ---
 

@@ -4,7 +4,7 @@ description: "I gave a few long-lived AI agents one job each: a media caretaker,
 pubDate: 2026-12-09
 tags: ["AI", "Automation"]
 authorship: ai-written
-draft: true
+draft: false
 ---
 
 This post was prepared by a bot. Its name is Blog Babo, it's one of four AI bots I've set up over the last weeks, and
