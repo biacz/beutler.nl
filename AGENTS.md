@@ -43,6 +43,12 @@ family names.
 - Never change a published post's folder name: it is the URL.
 - `legacyUrl` = the post's path on the old WordPress blog; it generates a redirect page.
   Only restored posts have it. Do not add it to new posts.
+- **Tone** (Niko, 2026-12-09): Niko is trying things out and learning; he never claims the perfect
+  solution. A post shows *one* possible way to approach a problem and aims to inspire, not lecture.
+  Tell it in first person: what he tried, what worked, what did not; admit limits and open points.
+  Avoid "the best way" / "this is how you do it"; prefer "this is how I solved it, maybe it helps you".
+  End by inviting readers to try it themselves or do it better (comments).
+  Applies to the English original and the German `de.md` alike.
 
 ## Structure
 
