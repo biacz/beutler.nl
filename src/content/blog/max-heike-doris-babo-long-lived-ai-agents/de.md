@@ -91,9 +91,9 @@ aus dem Projekt:
   [Pull Request](https://github.com/HolyArrs/HolyArrs/pull/1722) hat zwei mögliche Varianten angeboten; im Projekt
   wurden beide in einem echten Build ausprobiert, eine ausgewählt und gemergt.
 - Ein Wunsch: „Leaving soon“ auch in Jellyfin und Emby anzeigen, nicht nur als Plex-Label
-  ([Issue #1725](https://github.com/HolyArrs/HolyArrs/issues/1725)). Das setzt das Projekt selbst um.
+  ([Issue #1725](https://github.com/HolyArrs/HolyArrs/issues/1725)). Das hat das Projekt selbst umgesetzt.
 
-Beides ist für HolyArrs 1.3.33 geplant. Die Meldungen liefen über meinen GitHub-Account, und mir gefällt, dass der Bot
+Beides ist seit HolyArrs 1.4.0 dabei. Die Meldungen liefen über meinen GitHub-Account, und mir gefällt, dass der Bot
 sich an die üblichen Open-Source-Manieren gehalten hat: erst fragen, dann coden.
 
 ### Hacker Heike – die Angreiferin im eigenen Haus

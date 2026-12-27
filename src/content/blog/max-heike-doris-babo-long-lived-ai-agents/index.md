@@ -86,9 +86,9 @@ locally, a worker wrote them up upstream – issue first, and a pull request onl
   [pull request](https://github.com/HolyArrs/HolyArrs/pull/1722) offered two possible looks; the maintainer tried both
   in a real build, picked one and merged it.
 - A wish: show "Leaving soon" in Jellyfin and Emby too, not only as a Plex label
-  ([issue #1725](https://github.com/HolyArrs/HolyArrs/issues/1725)). The maintainer is building that one themselves.
+  ([issue #1725](https://github.com/HolyArrs/HolyArrs/issues/1725)). The maintainer built that one themselves.
 
-Both are planned for HolyArrs 1.3.33. They went out under my GitHub account, and I like that the bot kept to the usual
+Both shipped in HolyArrs 1.4.0. They went out under my GitHub account, and I like that the bot kept to the usual
 open-source manners: ask first, code second.
 
 ### Hacker Heike – the in-house attacker
