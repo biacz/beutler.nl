@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="t d">
+  <title id="t">From the card to the present</title>
+  <desc id="d">A printed card carries a QR code. Scanning it starts the game in the browser. The player solves chapter after chapter, and the finale hands over the present. Below, the server knows the solutions, keeps the progress and holds the present back until the finale. The chapters send answers to the server, and the server releases the present. A game master page lets me follow live, send hints, skip a chapter or jump straight to the present.</desc>
+  <style>
+    .bg { fill: #ffffff; stroke: #e5e5e5; }
+    .box { fill: #fafaf9; stroke: #d9d9d6; }
+    .gift { fill: #fbeceb; stroke: #a62c21; }
+    .key { fill: #e8eef7; stroke: #1f4e8c; }
+    .h { font: 700 15px Inter, 'Segoe UI', system-ui, sans-serif; fill: #1d1e21; }
+    .b { font: 600 14px Inter, 'Segoe UI', system-ui, sans-serif; fill: #1d1e21; }
+    .s { font: 400 12px Inter, 'Segoe UI', system-ui, sans-serif; fill: #5b5e66; }
+    .m { text-anchor: middle; }
+    .arrow { stroke: #3d3f45; stroke-width: 2; fill: none; }
+    .head { fill: #3d3f45; }
+    .ink { fill: #3d3f45; }
+    .ribbon { stroke: #a62c21; stroke-width: 2; fill: none; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #1c1d21; stroke: #2f3137; }
+      .box { fill: #23252a; stroke: #3a3c43; }
+      .gift { fill: #33201f; stroke: #e0786d; }
+      .key { fill: #22324a; stroke: #8db4ec; }
+      .h, .b { fill: #e7e7e4; }
+      .s { fill: #a3a6ad; }
+      .arrow { stroke: #c9cacd; }
+      .head, .ink { fill: #c9cacd; }
+      .ribbon { stroke: #e0786d; }
+    }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0.5" y="0.5" width="759" height="329" rx="12"/>
+  <text class="h" x="24" y="34">From the card to the present</text>
+
+  <!-- card -->
+  <rect class="box" x="24" y="56" width="150" height="104" rx="8"/>
+  <g class="ink">
+    <path d="M85 68h10v10h-10z M103 68h10v10h-10z M85 86h10v10h-10z"/>
+    <path d="M98 70h3v3h-3z M98 78h3v3h-3z M103 84h3v3h-3z M109 87h4v4h-4z M99 90h3v6h-3z M105 93h4v3h-4z M87 81h3v3h-3z"/>
+  </g>
+  <text class="b m" x="99" y="121">Paper card</text>
+  <text class="s m" x="99" y="141">scan the QR code</text>
+
+  <!-- chapters -->
+  <rect class="box" x="234" y="56" width="292" height="104" rx="8"/>
+  <g>
+    <rect class="key" x="252" y="70" width="56" height="26" rx="5"/>
+    <rect class="key" x="319" y="70" width="56" height="26" rx="5"/>
+    <rect class="key" x="386" y="70" width="56" height="26" rx="5"/>
+    <rect class="key" x="453" y="70" width="56" height="26" rx="5"/>
+    <text class="b m" x="280" y="88">1</text>
+    <text class="b m" x="347" y="88">2</text>
+    <text class="b m" x="414" y="88">3</text>
+    <text class="b m" x="481" y="88">…</text>
+  </g>
+  <text class="b m" x="380" y="121">Chapters in the browser</text>
+  <text class="s m" x="380" y="141">puzzles, story, hints if you want them</text>
+
+  <!-- present -->
+  <rect class="gift" x="586" y="56" width="150" height="104" rx="8"/>
+  <path class="ribbon" d="M646 78h30v20h-30z M661 78v20 M661 78c-10 -12 -16 -2 0 0c16 -2 10 -12 0 0"/>
+  <text class="b m" x="661" y="121">The present</text>
+  <text class="s m" x="661" y="141">only after the finale</text>
+
+  <path class="arrow" d="M176 108H230" marker-end="url(#a)"/>
+  <path class="arrow" d="M528 108H582" marker-end="url(#a)"/>
+
+  <!-- server -->
+  <rect class="key" x="234" y="222" width="292" height="84" rx="8"/>
+  <text class="b m" x="380" y="247">Server</text>
+  <text class="s m" x="380" y="268">knows the solutions, keeps the progress,</text>
+  <text class="s m" x="380" y="286">holds the present until the end</text>
+  <path class="arrow" d="M380 164V218" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text class="s" x="392" y="196">answers / next chapter</text>
+  <path class="arrow" d="M528 264H661V164" marker-end="url(#a)"/>
+
+  <!-- game master -->
+  <rect class="box" x="24" y="222" width="150" height="84" rx="8"/>
+  <text class="b m" x="99" y="247">Game master (me)</text>
+  <text class="s m" x="99" y="268">follow live, send hints,</text>
+  <text class="s m" x="99" y="286">skip a chapter</text>
+  <path class="arrow" d="M178 264H230" marker-start="url(#a)" marker-end="url(#a)"/>
+</svg>
