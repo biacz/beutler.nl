@@ -13,15 +13,21 @@
     "new": "node scripts/new-post.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.4.2"
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14"
   },
   "devDependencies": {
-    "@fontsource/inter": "^5.3.0",
-    "@fontsource/raleway": "^5.3.0",
-    "pagefind": "^1.5.2",
-    "satori": "^0.63.2",
-    "sharp": "^0.35.5"
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/raleway": "^5.3.1",
+    "pagefind": "^1.6.0",
+    "satori": "^0.64.3",
+    "sharp": "^0.35.6"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
