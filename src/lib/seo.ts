@@ -1,5 +1,5 @@
 // schema.org building blocks for JSON-LD (search engines read these; nothing visible on the page).
-import { AI, SITE } from '../consts';
+import { AI, modelOn, SITE } from '../consts';
 import { localize, LOCALE, type Lang } from '../i18n';
 import { postLang, postSlug, postUrl, type Post } from './posts';
 
@@ -17,7 +17,7 @@ export function postLd(post: Post, site: URL, image: string) {
   const url = new URL(postUrl(post), site).href;
   const ai = {
     '@type': 'SoftwareApplication',
-    name: `${AI.name} (${AI.model})`,
+    name: `${AI.name} (${modelOn(pubDate)})`,
     applicationCategory: 'AI assistant',
     creator: { '@type': 'Organization', name: AI.maker },
   };

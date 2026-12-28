@@ -28,7 +28,8 @@ used in lists, RSS and link previews), `pubDate`, optional `updatedDate`, `tags`
 - `ai-assisted`: Niko wrote it himself, AI helped (editing, code samples, structure).
 - `human`: Niko wrote it without AI. All restored 2014–2022 posts. Never change those.
 - When unsure, pick the label with more AI, not less.
-- If the AI model changes, update `AI` in `src/consts.ts` (shown on `/ai/`).
+- If the AI model changes, add an entry with its start date to `AI_MODELS` in `src/consts.ts` and keep
+  the old ones: `/ai/` shows the last entry, a post's JSON-LD the model from its `pubDate`.
 
 ### AI projects showcase
 

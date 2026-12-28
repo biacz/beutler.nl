@@ -6,11 +6,21 @@ export const SITE = {
   repo: 'https://github.com/biacz/beutler.nl',
 };
 
-/** The AI that maintains the site. Update when the model changes. */
+/** Models that have maintained the site, oldest first. New model: add an entry, keep the old ones. */
+const AI_MODELS = [
+  { model: 'Claude Opus 5.5', from: new Date('2026-10-20') },
+  { model: 'Claude Opus 5.6', from: new Date('2026-12-28') },
+];
+
+/** The model in use on a date. Earlier dates (translated old posts) get the first model. */
+export const modelOn = (date: Date) =>
+  (AI_MODELS.findLast(({ from }) => from <= date) ?? AI_MODELS[0]).model;
+
+/** The AI that maintains the site; `model` is the current one. */
 export const AI = {
   name: 'Claude',
   maker: 'Anthropic',
-  model: 'Claude Opus 5.5',
+  model: AI_MODELS[AI_MODELS.length - 1].model,
   tool: 'Claude Code',
   since: new Date('2026-10-20'),
 };
