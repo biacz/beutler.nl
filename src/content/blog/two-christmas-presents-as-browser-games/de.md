@@ -1,10 +1,10 @@
 ---
 title: "Karte scannen, Igel helfen: zwei Weihnachtsgeschenke als Browserspiel"
 description: "Dieses Jahr habe ich zwei Weihnachtsgeschenke in kleine Browserspiele verpackt, gebaut mit KI-Agenten. Wie sie funktionieren, was ich unterwegs ändern musste und ein paar Ideen zum Nachmachen."
-pubDate: 2026-12-27
+pubDate: 2026-12-28
 tags: ["AI", "Personal"]
 authorship: ai-written
-draft: true
+draft: false
 translation: ai
 ---
 

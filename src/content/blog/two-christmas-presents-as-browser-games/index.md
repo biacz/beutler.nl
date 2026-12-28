@@ -1,10 +1,10 @@
 ---
 title: "Scan the card, help the hedgehog: two Christmas presents as browser games"
 description: "This year I wrapped two Christmas presents in small browser games, built with AI agents. How they work, what I had to change along the way, and a few ideas you can reuse."
-pubDate: 2026-12-27
+pubDate: 2026-12-28
 tags: ["AI", "Personal"]
 authorship: ai-written
-draft: true
+draft: false
 ---
 
 This year, two of my Christmas presents came wrapped in a browser game. You get a folded paper card with a QR code, scan
